@@ -1,0 +1,17 @@
+[2026-01-20T23:29:07.064+0000] {taskinstance.py:1979} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Monthly_sales_report.check_file manual__2026-01-20T23:29:06.048001+00:00 [queued]>
+[2026-01-20T23:29:07.074+0000] {taskinstance.py:1979} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Monthly_sales_report.check_file manual__2026-01-20T23:29:06.048001+00:00 [queued]>
+[2026-01-20T23:29:07.075+0000] {taskinstance.py:2193} INFO - Starting attempt 1 of 3
+[2026-01-20T23:29:07.104+0000] {taskinstance.py:2217} INFO - Executing <Task(BashOperator): check_file> on 2026-01-20 23:29:06.048001+00:00
+[2026-01-20T23:29:07.109+0000] {standard_task_runner.py:60} INFO - Started process 285 to run task
+[2026-01-20T23:29:07.112+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'Monthly_sales_report', 'check_file', 'manual__2026-01-20T23:29:06.048001+00:00', '--job-id', '98', '--raw', '--subdir', 'DAGS_FOLDER/Monthly_sales_report.py', '--cfg-path', '/tmp/tmpjan4mwet']
+[2026-01-20T23:29:07.114+0000] {standard_task_runner.py:88} INFO - Job 98: Subtask check_file
+[2026-01-20T23:29:07.197+0000] {task_command.py:423} INFO - Running <TaskInstance: Monthly_sales_report.check_file manual__2026-01-20T23:29:06.048001+00:00 [running]> on host 602bcc716777
+[2026-01-20T23:29:07.271+0000] {taskinstance.py:2513} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='Monthly_sales_report' AIRFLOW_CTX_TASK_ID='check_file' AIRFLOW_CTX_EXECUTION_DATE='2026-01-20T23:29:06.048001+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-01-20T23:29:06.048001+00:00'
+[2026-01-20T23:29:07.273+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-01-20T23:29:07.274+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'shasum /opt/***/data/orders.csv']
+[2026-01-20T23:29:07.285+0000] {subprocess.py:86} INFO - Output:
+[2026-01-20T23:29:07.319+0000] {subprocess.py:93} INFO - 229dca43ae43060dbdea1ab17c0490eeba25ce7c  /opt/***/data/orders.csv
+[2026-01-20T23:29:07.321+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-01-20T23:29:07.343+0000] {taskinstance.py:1149} INFO - Marking task as SUCCESS. dag_id=Monthly_sales_report, task_id=check_file, execution_date=20260120T232906, start_date=20260120T232907, end_date=20260120T232907
+[2026-01-20T23:29:07.366+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-01-20T23:29:07.386+0000] {taskinstance.py:3312} INFO - 1 downstream tasks scheduled from follow-on schedule check

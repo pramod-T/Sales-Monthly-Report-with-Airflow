@@ -1,0 +1,28 @@
+[2026-01-20T21:35:48.517+0000] {taskinstance.py:1979} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: daily_sales_report.Cleaning_stage manual__2026-01-20T21:35:46.509239+00:00 [queued]>
+[2026-01-20T21:35:48.530+0000] {taskinstance.py:1979} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: daily_sales_report.Cleaning_stage manual__2026-01-20T21:35:46.509239+00:00 [queued]>
+[2026-01-20T21:35:48.532+0000] {taskinstance.py:2193} INFO - Starting attempt 1 of 2
+[2026-01-20T21:35:48.549+0000] {taskinstance.py:2217} INFO - Executing <Task(PythonOperator): Cleaning_stage> on 2026-01-20 21:35:46.509239+00:00
+[2026-01-20T21:35:48.555+0000] {standard_task_runner.py:60} INFO - Started process 758 to run task
+[2026-01-20T21:35:48.559+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'daily_sales_report', 'Cleaning_stage', 'manual__2026-01-20T21:35:46.509239+00:00', '--job-id', '88', '--raw', '--subdir', 'DAGS_FOLDER/daily_sales_report.py', '--cfg-path', '/tmp/tmp2kqeknfi']
+[2026-01-20T21:35:48.562+0000] {standard_task_runner.py:88} INFO - Job 88: Subtask Cleaning_stage
+[2026-01-20T21:35:48.640+0000] {task_command.py:423} INFO - Running <TaskInstance: daily_sales_report.Cleaning_stage manual__2026-01-20T21:35:46.509239+00:00 [running]> on host 154ced91c956
+[2026-01-20T21:35:48.715+0000] {taskinstance.py:2513} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='daily_sales_report' AIRFLOW_CTX_TASK_ID='Cleaning_stage' AIRFLOW_CTX_EXECUTION_DATE='2026-01-20T21:35:46.509239+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-01-20T21:35:46.509239+00:00'
+[2026-01-20T21:35:48.717+0000] {logging_mixin.py:188} INFO - preprocessing started
+[2026-01-20T21:35:48.756+0000] {logging_mixin.py:188} INFO - preprocess finished
+[2026-01-20T21:35:48.757+0000] {python.py:202} INFO - Done. Returned value was:           id order_date ship_mode customer_id     sales  year  month  quarter
+0     100006 2014-09-07  Standard    DK-13375   377.970  2014      9        3
+1     100090 2014-07-08  Standard    EB-13705   699.192  2014      7        3
+2     100293 2014-03-14  Standard    NF-18475    91.056  2014      3        1
+3     100328 2014-01-28  Standard    JC-15340     3.928  2014      1        1
+4     100363 2014-04-08  Standard    JM-15655    21.376  2014      4        2
+...      ...        ...       ...         ...       ...   ...    ...      ...
+5004  168802 2017-11-03  Standard    JO-15145    18.368  2017     11        4
+5005  169320 2017-07-23    Second    LH-16900   171.430  2017      7        3
+5006  169488 2017-09-07     First    AA-10375    56.860  2017      9        3
+5007  169502 2017-08-28  Standard    MG-17650   113.410  2017      8        3
+5008  169551 2017-07-07     First    RL-19615  1344.838  2017      7        3
+
+[5009 rows x 8 columns]
+[2026-01-20T21:35:48.823+0000] {taskinstance.py:1149} INFO - Marking task as SUCCESS. dag_id=daily_sales_report, task_id=Cleaning_stage, execution_date=20260120T213546, start_date=20260120T213548, end_date=20260120T213548
+[2026-01-20T21:35:48.854+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-01-20T21:35:48.877+0000] {taskinstance.py:3312} INFO - 0 downstream tasks scheduled from follow-on schedule check

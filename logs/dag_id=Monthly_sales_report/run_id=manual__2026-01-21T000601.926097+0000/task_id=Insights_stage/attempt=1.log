@@ -1,0 +1,16 @@
+[2026-01-21T00:06:05.555+0000] {taskinstance.py:1979} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Monthly_sales_report.Insights_stage manual__2026-01-21T00:06:01.926097+00:00 [queued]>
+[2026-01-21T00:06:05.562+0000] {taskinstance.py:1979} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Monthly_sales_report.Insights_stage manual__2026-01-21T00:06:01.926097+00:00 [queued]>
+[2026-01-21T00:06:05.564+0000] {taskinstance.py:2193} INFO - Starting attempt 1 of 2
+[2026-01-21T00:06:05.575+0000] {taskinstance.py:2217} INFO - Executing <Task(PythonOperator): Insights_stage> on 2026-01-21 00:06:01.926097+00:00
+[2026-01-21T00:06:05.579+0000] {standard_task_runner.py:60} INFO - Started process 348 to run task
+[2026-01-21T00:06:05.582+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'Monthly_sales_report', 'Insights_stage', 'manual__2026-01-21T00:06:01.926097+00:00', '--job-id', '104', '--raw', '--subdir', 'DAGS_FOLDER/Monthly_sales_report.py', '--cfg-path', '/tmp/tmphhavs2pd']
+[2026-01-21T00:06:05.584+0000] {standard_task_runner.py:88} INFO - Job 104: Subtask Insights_stage
+[2026-01-21T00:06:05.659+0000] {task_command.py:423} INFO - Running <TaskInstance: Monthly_sales_report.Insights_stage manual__2026-01-21T00:06:01.926097+00:00 [running]> on host f07df05342c2
+[2026-01-21T00:06:05.736+0000] {taskinstance.py:2513} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='Monthly_sales_report' AIRFLOW_CTX_TASK_ID='Insights_stage' AIRFLOW_CTX_EXECUTION_DATE='2026-01-21T00:06:01.926097+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-01-21T00:06:01.926097+00:00'
+[2026-01-21T00:06:05.737+0000] {logging_mixin.py:188} INFO - Insights Function execucuting
+[2026-01-21T00:06:05.771+0000] {logging_mixin.py:188} INFO - Average Order Value: 434.63
+[2026-01-21T00:06:05.783+0000] {logging_mixin.py:188} INFO - insights function ended
+[2026-01-21T00:06:05.784+0000] {python.py:202} INFO - Done. Returned value was: None
+[2026-01-21T00:06:05.794+0000] {taskinstance.py:1149} INFO - Marking task as SUCCESS. dag_id=Monthly_sales_report, task_id=Insights_stage, execution_date=20260121T000601, start_date=20260121T000605, end_date=20260121T000605
+[2026-01-21T00:06:05.836+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-01-21T00:06:05.860+0000] {taskinstance.py:3312} INFO - 1 downstream tasks scheduled from follow-on schedule check
