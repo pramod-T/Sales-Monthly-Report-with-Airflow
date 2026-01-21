@@ -44,7 +44,7 @@ with DAG(
     #task 4
     email = EmailOperator(
     task_id="send_email",
-    to="pramodteepireddy@gmail.com",
+    to="", #add Your email here
     subject="Monthly Sales Summary Report Generated",
     html_content="{{ ti.xcom_pull(task_ids='Insights_stage', key='email_html') }}",
     files=["/opt/airflow/data/sales_summary.csv"]
